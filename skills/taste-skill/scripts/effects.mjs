@@ -45,6 +45,9 @@ import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { pick as dealEffects, filterEffects, SLOTS, KINDS } from '../assets/effects/pick.js';
 import { pageKind, fitsKind, FIT, TONES, INTENSITIES } from './moments.mjs';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FX = path.join(ROOT, 'assets', 'effects');
